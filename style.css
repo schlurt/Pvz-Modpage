@@ -1,3 +1,9 @@
+@font-face {
+  font-family: 'Level';
+  src: url('Burbank Big Condensed Bold.otf') format('otf'),
+   }
+
+
 body{
  background-color: #69a353;
 }
@@ -33,6 +39,10 @@ table.zalmanac{
  #palmanac{
   border-radius: 10px;
  }
+
+.stagetitle{
+  font-family: 'Level', sans-serif;
+}
 
 td{
  text-align: center;
